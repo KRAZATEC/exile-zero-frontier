@@ -1,0 +1,61 @@
+EXILE   /   ZERO FRONTIER
+Quiet Line   •   0.6   •   Windows x64   •   Offline preview
+
+Extract the full Windows archive to a folder. Start EXILE.exe.
+The executable contains the game data. Keep Godot.txt with it.
+
+FIRST TRIP
+Choose Campaign from the title screen. Pick a local profile and difficulty.
+Story halves exposure. All three difficulties have the same story.
+Beacon practice and Haven Ascent are separate from the campaign.
+Take the emergency module at Relay 07. Use the pickup point again to
+call the shuttle home. At Haven, open Dispatch to choose your next trip.
+
+MOVE AND TRAVEL
+WASD moves and drives. The mouse turns the camera. Shift runs.
+Space jumps, rises in flight or brakes the rover. C crouches. Ctrl descends.
+E interacts, boards and exits. Q launches or recalls the drone. F scans.
+M opens Dispatch. Tab opens Pack. T opens offline ATLAS.
+R recovers at a safe pad. Esc pauses and offers manual saving.
+
+Board the rover for the long roads. Come to a stop on the orange ring.
+Dispatch lets you return to Haven after field objectives and skip the
+drive to previously registered stops on eligible calls. Freight is timed.
+After Letters Afloat and Clear Skies, the ferry and lookout shortcuts are
+available in Dispatch during a free revisit to their districts.
+
+YOUR CHARACTER
+The story follows Iri Sen. Suit locker changes colours at the title.
+At Haven choose Dispatch > Suit mirror and field kit. Scroll to change
+the callsign, suit, visor, patch, kit, face, hair or Haven helmet.
+Apply saves the look to the active profile. Cancel leaves it unchanged.
+The helmet goes back on during field missions.
+
+ECHO AND DEEPCORE
+Launch the drone outside the clinic canopy while standing still.
+Hover over the gold hatch, press F, wait for confirmation, descend
+and use E within three metres while still. The wired link to the left
+can also handle both steps. The service light suspends inspection.
+Clear the blue seams in order. Hold still until each cut finishes.
+Wait for Sela to catch up, board her, then enter the rover yourself.
+At zero power, required cuts can still be completed manually.
+
+WORKSHOP
+Build the survey head after Last Tram. The relay and liner unlock Frost.
+Revisit a registered district through Local signals. Read its archive,
+then approach the marked crate and use E. Stay still until recovery ends.
+New rover parts take two alloy and matching salvage. Owned parts refit
+for free. Pack offers a 30-point patch at a damaged rover if you have
+ordinary wire and alloy. Starred wire is reserved for the survey head.
+Freight earns two alloy per delivery after the story.
+
+SOUND AND SAVES
+Campaign > Sound, speech and display controls the night mix, channel
+levels, campaign text and optional English system narration. Speech
+depends on installed voices. Captions work without them.
+The profile menu can restore a manual save and the checkpoint before
+the final pump choice. Before switching builds, exit and back up
+%APPDATA%\Godot\app_userdata\EXILE - Zero Frontier
+
+This preview has compact districts, generated art and synthesized sound.
+It has not completed commercial release qualification.

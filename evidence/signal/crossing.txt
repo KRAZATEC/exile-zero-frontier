@@ -1,0 +1,32 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS  arrival 0.46 m (68.54981, 0.00125, -48.89611)
+PASS  arrival 1.09 m (91.49937, 0.00125, -61.6449)
+PASS  prompt Vault (91.49937, 0.00125, -61.6449)
+PASS  start Vault (91.5144, 0.00125, -61.64832)
+PASS  land Vault (93.5367, 0.00125, -62.10793)
+Vault grip samples 18 max error 0.00003675403423 m   sole samples 0 max error 0.0 m   grips [-1]
+PASS  measured contacts (93.5367, 0.00125, -62.10793)
+PASS  arrival 0.98 m (97.60365, 0.00125, -63.28703)
+PASS  prompt Climb ladder (97.60365, 0.00125, -63.28703)
+PASS  start Climb ladder (97.60586, 0.001275, -63.28785)
+PASS  climbing camera clears the wall (98.01791, 2.452165, -63.44006)
+PASS  land Climb ladder (100.374, 4.801001, -64.0442)
+Climb ladder grip samples 203 max error 0.00015729574079 m   sole samples 202 max error 0.00022682767303 m   grips [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+PASS  measured contacts (100.374, 4.801001, -64.0442)
+PASS  arrival 0.79 m (101.2854, 4.801001, -64.21982)
+PASS  prompt Descend (101.2854, 4.801001, -64.21982)
+PASS  start Descend (101.2909, 4.801254, -64.22092)
+PASS  climbing camera clears the wall (102.5913, 2.410993, -64.47946)
+PASS  land Descend (102.3863, 0.000023, -64.45653)
+Descend grip samples 199 max error 0.00038832347491 m   sole samples 197 max error 0.00041332709952 m   grips [20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3]
+PASS  measured contacts (102.3863, 0.000023, -64.45653)
+PASS  arrival 0.35 m (134.6474, 3.780153, -63.9962)
+PASS  arrival 1.34 m (165.7397, 4.001001, -52.46661)
+PASS  module secured (166.0543, 4.001001, -52.13844)
+PASS  arrival 0.44 m (135.4165, 3.908462, -63.84579)
+PASS  arrival 0.43 m (102.4183, 0.001, -56.58892)
+PASS  arrival 0.43 m (69.41516, 0.001, -49.09426)
+PASS  arrival 5.90 m (35.74598, 0.001, -41.32582)
+PASS  expedition via catwalk 291.1 m in 62.42 s (35.74598, 0.001, -41.32582)
+CROSSING DONE

@@ -1,0 +1,57 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS 0.5 checkpoint defaults to helmet on
+PASS regional clock JSON round trip
+PASS rain phase retained
+PASS snow phase retained
+PASS reject corrupt climate record
+PASS legacy JSON migration
+PASS alert after repeated sightings
+PASS search only at remembered location
+PASS search expires
+PASS seam closed
+PASS route refreshed when seam opens
+PASS basalt base
+PASS basalt n
+PASS basalt orm
+PASS ceramic base
+PASS ceramic n
+PASS ceramic orm
+PASS regolith base
+PASS regolith n
+PASS regolith orm
+PASS frost base
+PASS frost n
+PASS frost orm
+PASS alloy base
+PASS alloy n
+PASS alloy orm
+PASS drift loop
+PASS interval loop
+PASS answer loop
+PASS wheel loop
+PASS haven loop
+PASS cancel discards preview
+PASS portrait survives reload
+PASS archive 1
+PASS single cache reward 1
+PASS archive 2
+PASS single cache reward 2
+PASS archive 3
+PASS single cache reward 3
+PASS archive 4
+PASS single cache reward 4
+PASS archive 5
+PASS single cache reward 5
+PASS one purchase Brace
+PASS one purchase Long struts
+PASS one purchase Battery
+PASS one purchase Winch
+PASS one purchase Scanner
+PASS one purchase Fast dock
+PASS one purchase Cutter cradle
+PASS one purchase Repair kit
+PASS patch protected stock and duplicate request
+PASS story recipe after optional spending
+PASS scope follows focus
+PRODUCTION DONE 0

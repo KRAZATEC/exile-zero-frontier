@@ -1,0 +1,66 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+OpenGL API 3.3.0 - Build 32.0.101.7088 - Compatibility - Using Device: Intel - Intel(R) UHD Graphics
+
+Movie Maker mode enabled, recording movie in 1280×720 @ 30 FPS...
+PASS complete mission radio key set
+PASS radio 2.east
+PASS radio 2.signal
+PASS radio 3.fuse
+PASS radio 3.scan
+PASS radio 3.drop
+PASS radio 3.door
+PASS radio 3.sample
+PASS radio 3.pump
+PASS radio 3.escort
+PASS radio 3.board
+PASS radio 4.clock
+PASS radio 4.dial
+PASS radio 4.junction
+PASS radio 5.chalk
+PASS radio 5.locate
+PASS radio 5.lift
+PASS radio 5.escort
+PASS radio 6.a
+PASS radio 6.b
+PASS radio 6.c
+PASS radio 6.align
+PASS radio 7.scan
+PASS radio 7.drop
+PASS radio 8.motor
+PASS radio 8.ferry
+PASS radio 8.escort
+PASS radio 9.lock
+PASS radio 9.summit
+PASS radio 10.part
+PASS radio 10.radio
+PASS radio 10.escort
+PASS radio 11.iron
+PASS radio 11.echo
+PASS radio 11.quay
+PASS radio 12.selector
+PASS radio 12.walk
+PASS voice bank routing and fallback
+PASS cold breath
+PASS reduced motion
+PASS fallback
+PASS road built without active colliders
+PASS obsolete route released
+PASS staged road adopted
+PASS Spanish arrival
+PASS quay
+PASS interior reflection
+PASS dry exterior
+PASS language switch
+PASS independent 3D quality 1
+PASS independent 3D quality 2
+PASS independent 3D quality 0
+PASS two speakers
+PASS release on title
+SIGNAL DONE 0
+--------------------------------------------------------------------------------
+Done recording movie at path: ./tmp/signal/review.avi
+62 frames at 30 FPS (movie length: 00:00:02:02), recorded in 00:00:18 (11% of real-time speed).
+CPU render time: 2.66 seconds (average: 42.84 ms/frame)
+GPU render time: 0.76 seconds (average: 12.23 ms/frame)
+Encoding time: 2.50 seconds (average: 40.36 ms/frame)
+--------------------------------------------------------------------------------

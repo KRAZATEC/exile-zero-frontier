@@ -1,0 +1,32 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS  launch trial  (0.0, 0.010166, 0.0)
+PASS  timer waits for movement  (0.0, 0.010166, 0.0)
+PASS  advance 4.54  (0.000065, 0.011, -4.967712)
+PASS  vault prompt  (0.000065, 0.011, -4.967712)
+PASS  swept vault  (0.000061, 0.866, -5.584618)
+PASS  land on other side  (0.000069, 0.011, -7.040001)
+PASS  advance 9.54  (0.000099, 0.011, -9.954414)
+PASS  vault prompt  (0.000099, 0.011, -9.954414)
+PASS  swept vault  (0.000099, 1.166, -10.46763)
+PASS  land on other side  (0.000099, 0.011, -12.04)
+Flat contacts 25 stance samples 347 maximum drift 0.00004633422941 m
+PASS  flat stance drift under 3 cm  (0.000099, 0.011, -12.04)
+PASS  advance 16.40  (0.000168, 0.541633, -16.82154)
+PASS  three steps  (0.000168, 0.541633, -16.82154)
+PASS  advance 17.95  (0.000114, 0.541633, -18.00217)
+PASS  ceiling blocks standing  (0.000114, 0.541633, -18.00217)
+PASS  advance 21.57  (0.000053, 0.541633, -22.01339)
+PASS  walk out and stand  (0.000053, 0.541633, -22.01339)
+PASS  ladder prompt  (0.000053, 0.541633, -22.01339)
+PASS  stop mid-climb  (0.000004, 2.034076, -22.455)
+PASS  reverse  (0.000004, 1.452401, -22.455)
+PASS  ladder exit  (-0.000004, 3.841, -24.27333)
+PASS  advance 27.00  (0.000042, 3.841, -26.91107)
+PASS  summit finish  (0.000042, 3.841, -26.91107)
+PASS  finish saves all five checkpoints  (0.000042, 3.841, -26.91107)
+Splits ms [2683, 5383, 9733, 15700, 16550]
+PASS  fresh trial on restart  (0.0, 0.010166, 0.0)
+PASS  restart keeps prior best only  (0.0, 0.010166, 0.0)
+PASS  trial returns to title  
+ASCENT DONE

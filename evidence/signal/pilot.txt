@@ -1,0 +1,217 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS campaign title
+PASS beacon handoff
+PASS launch 2
+PASS focus capacitor
+PASS committed capacitor
+road 1   (-0.000026, 0.777115, -307.4354)  /  (0.0, 0.0, -310.0)
+PASS canopy
+PASS seat release
+PASS focus east
+PASS committed east
+PASS focus signal
+PASS committed signal
+PASS intake 2
+PASS launch 3
+PASS focus fuse
+PASS committed fuse
+road 2   (-0.00001, 0.788816, -847.8006)  /  (0.0, 0.0, -850.0)
+PASS canopy
+PASS seat release
+PASS focus scan
+PASS launch drone
+PASS committed scan
+PASS focus drop
+PASS drone dock
+PASS committed drop
+PASS focus door
+PASS committed door
+PASS focus cut1
+PASS committed cut1
+PASS focus cut2
+PASS committed cut2
+PASS focus cut3
+PASS committed cut3
+PASS focus sample
+PASS committed sample
+PASS focus pump
+PASS committed pump
+PASS focus escort
+PASS committed escort
+PASS focus board
+PASS committed board
+PASS intake 3
+PASS launch 4
+PASS canopy
+PASS seat release
+PASS focus clock
+PASS committed clock
+PASS focus dial
+PASS committed dial
+PASS focus junction
+PASS committed junction
+PASS intake 4
+PASS Survey head
+PASS launch 7
+PASS canopy
+PASS seat release
+PASS focus scan
+PASS committed scan
+PASS focus drop
+PASS committed drop
+PASS focus drain
+PASS committed drain
+PASS intake 7
+PASS launch 8
+PASS canopy
+PASS seat release
+PASS focus motor
+PASS committed motor
+PASS focus ferry
+PASS committed ferry
+PASS focus escort
+PASS committed escort
+PASS focus board
+PASS committed board
+PASS intake 8
+PASS Winter liner
+PASS launch 5
+PASS canopy
+PASS seat release
+PASS focus chalk
+PASS committed chalk
+PASS focus locate
+PASS committed locate
+PASS focus cut1
+PASS committed cut1
+PASS focus cut2
+PASS committed cut2
+PASS focus cut3
+PASS committed cut3
+PASS focus lift
+PASS committed lift
+PASS focus escort
+PASS committed escort
+PASS focus board
+PASS committed board
+PASS intake 5
+PASS launch 6
+PASS canopy
+PASS seat release
+PASS focus a
+PASS committed a
+PASS focus b
+PASS committed b
+PASS focus c
+PASS committed c
+PASS focus align
+PASS committed align
+PASS focus strip
+PASS committed strip
+PASS intake 6
+PASS Clock relay
+PASS launch 9
+PASS canopy
+PASS seat release
+PASS focus lock
+PASS committed lock
+PASS focus climb
+PASS committed climb
+PASS focus summit
+PASS committed summit
+PASS intake 9
+PASS launch 10
+PASS canopy
+PASS seat release
+PASS focus part
+PASS committed part
+PASS focus radio
+PASS committed radio
+PASS focus escort
+PASS committed escort
+PASS focus board
+PASS committed board
+PASS intake 10
+PASS launch 11
+PASS canopy
+PASS seat release
+PASS focus iron
+PASS next road streamed iron
+PASS clock caption retained iron
+PASS committed iron
+PASS canopy
+PASS seat release
+PASS focus echo
+PASS next road streamed echo
+PASS clock caption retained echo
+PASS committed echo
+PASS canopy
+PASS seat release
+PASS focus quay
+PASS committed quay
+PASS intake 11
+PASS launch 12
+PASS focus selector
+PASS committed selector
+PASS focus walk
+PASS committed walk
+PASS intake 12
+PASS launch 13
+PASS focus one
+PASS committed one
+PASS focus two
+PASS committed two
+PASS focus three
+PASS committed three
+PASS focus table
+PASS committed table
+PASS intake 13
+PASS launch 14
+PASS canopy
+PASS seat release
+PASS focus plate
+PASS committed plate
+PASS focus install
+PASS committed install
+PASS intake 14
+PASS launch 15
+PASS canopy
+PASS seat release
+PASS focus card
+PASS committed card
+PASS focus ticket
+PASS committed ticket
+PASS intake 15
+PASS launch 16
+PASS canopy
+PASS seat release
+PASS focus seam
+PASS committed seam
+PASS focus roll
+PASS committed roll
+PASS intake 16
+PASS launch 17
+PASS canopy
+PASS seat release
+PASS focus bag1
+PASS committed bag1
+PASS focus bag2
+PASS committed bag2
+PASS intake 17
+PASS launch 18
+PASS canopy
+PASS seat release
+PASS focus camp1
+PASS committed camp1
+PASS focus camp2
+PASS committed camp2
+PASS intake 18
+PASS launch 19
+PASS canopy
+PASS seat release
+PASS focus freight
+PASS committed freight
+PASS intake 19
+PASS title restored
+PILOT DONE 0

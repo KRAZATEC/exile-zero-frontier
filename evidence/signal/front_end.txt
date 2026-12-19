@@ -1,0 +1,20 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS  mouse opens suit locker
+PASS  preview is separate
+PASS  Cancel restores porcelain
+PASS  Apply persists selection to a fresh preferences instance
+PASS  remap and save Use
+PASS  refuse duplicate binding
+PASS  restore controls
+PASS  settings saved
+PASS  Play intro off transfers control immediately
+PASS  Space jumps
+PASS  C lowers capsule
+PASS  blocked overhead prevents standing
+PASS  stands when overhead clears
+PASS  Shift binding
+PASS  Escape opens pause
+PASS  Restart preserves applied suit
+PASS  return to title releases movement
+PASS  unknown suit falls back to default

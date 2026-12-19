@@ -1,0 +1,63 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Q02  seed 73019   60 Hz  time scale 16.0
+PASS  title owns input on startup
+PASS  launch starts signal sequence
+PASS  unskipped handoff with selected suit
+ROUND 1
+PASS  3 m corridor sampled at 25 cm intervals to module approach
+PASS  closed signal gate blocks crossing
+PASS  walk to (40.0, 42.2857)  0.34 m remaining  2.38 s
+PASS  walk to (30.0, 40.0)  0.99 m remaining  2.25 s
+PASS  empty return rejected
+PASS  pause freezes simulation, clears commands
+PASS  resume with Esc
+PASS  walk to (69.0, 49.0)  0.85 m remaining  8.90 s
+PASS  walk to (93.0, 91.0)  0.85 m remaining  11.23 s
+PASS  walk to (135.0, 64.0)  0.85 m remaining  11.93 s
+PASS  walk to (167.0, 52.0)  20.41 m remaining  3.37 s
+PASS  walk to (167.0, 52.0)  1.73 m remaining  4.28 s
+PASS  module in focus
+PASS  gate collision released on pickup
+PASS  3 m corridor sampled at 25 cm intervals to module approach
+PASS  single pickup, world changed after duplicate use
+PASS  fault injection, restored safe anchor with payload
+PASS  walk to (135.0, 64.0)  0.87 m remaining  8.57 s
+PASS  walk to (102.0, 56.5)  15.93 m remaining  4.55 s
+PASS  walk to (102.0, 56.5)  0.84 m remaining  3.50 s
+PASS  walk to (69.0, 49.0)  0.90 m remaining  7.72 s
+PASS  walk to (30.0, 40.0)  18.94 m remaining  5.03 s
+PASS  walk to (30.0, 40.0)  5.98 m remaining  2.98 s
+PASS  completed and restart focused
+PASS  distance 326.0 m duration 83.70 s (simulated)
+PASS  completion latched
+PASS  fresh scene after restart
+ROUND 2
+PASS  3 m corridor sampled at 25 cm intervals to module approach
+PASS  closed signal gate blocks crossing
+PASS  walk to (40.0, 42.2857)  0.39 m remaining  1.93 s
+PASS  walk to (30.0, 40.0)  0.99 m remaining  1.80 s
+PASS  empty return rejected
+PASS  pause freezes simulation, clears commands
+PASS  resume with Esc
+PASS  walk to (69.0, 49.0)  0.83 m remaining  6.25 s
+PASS  walk to (93.0, 91.0)  0.85 m remaining  7.88 s
+PASS  walk to (135.0, 64.0)  0.86 m remaining  8.45 s
+PASS  walk to (167.0, 52.0)  20.36 m remaining  2.37 s
+PASS  walk to (167.0, 52.0)  1.77 m remaining  2.93 s
+PASS  module in focus
+PASS  gate collision released on pickup
+PASS  3 m corridor sampled at 25 cm intervals to module approach
+PASS  single pickup, world changed after duplicate use
+PASS  fault injection, restored safe anchor with payload
+PASS  walk to (135.0, 64.0)  0.83 m remaining  6.40 s
+PASS  walk to (102.0, 56.5)  15.96 m remaining  3.18 s
+PASS  walk to (102.0, 56.5)  0.83 m remaining  2.50 s
+PASS  walk to (69.0, 49.0)  0.83 m remaining  5.47 s
+PASS  walk to (30.0, 40.0)  18.99 m remaining  3.45 s
+PASS  walk to (30.0, 40.0)  5.89 m remaining  1.97 s
+PASS  completed and restart focused
+PASS  distance 326.0 m duration 62.42 s (simulated)
+PASS  completion latched
+PASS  fresh scene after restart
+Q02 DONE

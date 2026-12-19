@@ -1,0 +1,83 @@
+cue,language,bus,script,asset,status
+2.east,en,Dialogue,IRI   Still warm. Who changed this capacitor before us?,res://signal/voice/en/2.east.ogg,Missing
+2.east,es,Dialogue,IRI   Aún está caliente. ¿Quién cambió este condensador antes de que llegáramos?,res://signal/voice/es/2.east.ogg,Missing
+2.signal,en,Radio,ATLAS   Echo is returning your call. The reply is eleven seconds late.,res://signal/voice/en/2.signal.ogg,Missing
+2.signal,es,Radio,ATLAS   Eco responde a tu llamada con once segundos de retraso.,res://signal/voice/es/2.signal.ogg,Missing
+3.fuse,en,Dialogue,"SELA   If you hear this, bring the little fuse. Leave the big pump alone.",res://signal/voice/en/3.fuse.ogg,Missing
+3.fuse,es,Dialogue,"SELA   Si me oyes, trae el fusible pequeño. No toques la bomba grande.",res://signal/voice/es/3.fuse.ogg,Missing
+3.scan,en,Radio,ATLAS   One bracelet above the waterline. Signal confirmed.,res://signal/voice/en/3.scan.ogg,Missing
+3.scan,es,Radio,ATLAS   Una pulsera sobre el agua. Señal confirmada.,res://signal/voice/es/3.scan.ogg,Missing
+3.drop,en,Dialogue,SELA   You heard me? / IRI   Every eleven seconds.,res://signal/voice/en/3.drop.ogg,Missing
+3.drop,es,Dialogue,SELA   ¿Me oías? / IRI   Cada once segundos.,res://signal/voice/es/3.drop.ogg,Missing
+3.door,en,Dialogue,SELA   Look for the blue fractures. The silver rails hold the roof.,res://signal/voice/en/3.door.ogg,Missing
+3.door,es,Dialogue,SELA   Busca las grietas azules. Los rieles plateados sostienen el techo.,res://signal/voice/es/3.door.ogg,Missing
+3.sample,en,Dialogue,IRI   The ore rings when I touch it. Can you hear that?,res://signal/voice/en/3.sample.ogg,Missing
+3.sample,es,Dialogue,IRI   El mineral suena cuando lo toco. ¿Lo oyes?,res://signal/voice/es/3.sample.ogg,Missing
+3.pump,en,Dialogue,SELA   Pressure falling. I can get to the ramp.,res://signal/voice/en/3.pump.ogg,Missing
+3.pump,es,Dialogue,SELA   Baja la presión. Ya puedo llegar a la rampa.,res://signal/voice/es/3.pump.ogg,Missing
+3.escort,en,Dialogue,SELA   Don't hurry. I haven't stood up in nine days.,res://signal/voice/en/3.escort.ogg,Missing
+3.escort,es,Dialogue,SELA   Despacio. Llevo nueve días sin ponerme de pie.,res://signal/voice/es/3.escort.ogg,Missing
+3.board,en,Dialogue,SELA   I thought I'd forgotten what a motor sounded like.,res://signal/voice/en/3.board.ogg,Missing
+3.board,es,Dialogue,SELA   Creí que había olvidado el sonido de un motor.,res://signal/voice/es/3.board.ogg,Missing
+4.clock,en,Dialogue,SELA   Read the clock on the tram. Ignore the hands. Listen for the brake.,res://signal/voice/en/4.clock.ogg,Missing
+4.clock,es,Dialogue,SELA   Mira el reloj del tranvía. Olvida las agujas. Escucha el freno.,res://signal/voice/es/4.clock.ogg,Missing
+4.dial,en,Dialogue,IRI   Both hands are still. The brake keeps counting.,res://signal/voice/en/4.dial.ogg,Missing
+4.dial,es,Dialogue,IRI   Las agujas no se mueven. El freno sigue marcando el tiempo.,res://signal/voice/es/4.dial.ogg,Missing
+4.junction,en,Dialogue,"SELA   Two pulses. One in the iron, one in the water.",res://signal/voice/en/4.junction.ogg,Missing
+4.junction,es,Dialogue,SELA   Dos pulsos. Uno en el hierro y otro en el agua.,res://signal/voice/es/4.junction.ogg,Missing
+5.chalk,en,Dialogue,OLAN   White marks mean good air. Follow the silver rail.,res://signal/voice/en/5.chalk.ogg,Missing
+5.chalk,es,Dialogue,OLAN   Las marcas blancas indican aire limpio. Sigue el riel plateado.,res://signal/voice/es/5.chalk.ogg,Missing
+5.locate,en,Dialogue,OLAN   I can hear your boots. Three thin seams between us.,res://signal/voice/en/5.locate.ogg,Missing
+5.locate,es,Dialogue,OLAN   Oigo tus botas. Nos separan tres vetas finas.,res://signal/voice/es/5.locate.ogg,Missing
+5.lift,en,Dialogue,OLAN   There goes the lift. Leave it running for the late shift.,res://signal/voice/en/5.lift.ogg,Missing
+5.lift,es,Dialogue,OLAN   Ahí va el ascensor. Déjalo en marcha para el turno de noche.,res://signal/voice/es/5.lift.ogg,Missing
+5.escort,en,Dialogue,OLAN   Mind the collar. Stay where I can see you.,res://signal/voice/en/5.escort.ogg,Missing
+5.escort,es,Dialogue,OLAN   Cuidado con el brocal. Quédate donde pueda verte.,res://signal/voice/es/5.escort.ogg,Missing
+6.a,en,Dialogue,OLAN   The first line is the test you sent from orbit.,res://signal/voice/en/6.a.ogg,Missing
+6.a,es,Dialogue,OLAN   La primera línea es la prueba que enviaste desde la órbita.,res://signal/voice/es/6.a.ogg,Missing
+6.b,en,Dialogue,OLAN   The second is the mine replying through the piers.,res://signal/voice/en/6.b.ogg,Missing
+6.b,es,Dialogue,OLAN   La segunda es la respuesta de la mina a través de los pilares.,res://signal/voice/es/6.b.ogg,Missing
+6.c,en,Dialogue,"IRI   And that last one is the clinic. Same gap, twice.",res://signal/voice/en/6.c.ogg,Missing
+6.c,es,Dialogue,"IRI   Y la última es la clínica. El mismo intervalo, dos veces.",res://signal/voice/es/6.c.ogg,Missing
+6.align,en,Dialogue,IRI   That's my signature on the strip. I approved the common clock.,res://signal/voice/en/6.align.ogg,Missing
+6.align,es,Dialogue,IRI   Esa es mi firma en la cinta. Yo aprobé el reloj común.,res://signal/voice/es/6.align.ogg,Missing
+7.scan,en,Dialogue,JUN   The kite is theirs. Watch the little one wave.,res://signal/voice/en/7.scan.ogg,Missing
+7.scan,es,Dialogue,JUN   La cometa es suya. Mira cómo saluda el pequeño.,res://signal/voice/es/7.scan.ogg,Missing
+7.drop,en,Dialogue,JUN   Parcel in the basket. They're out of the wind.,res://signal/voice/en/7.drop.ogg,Missing
+7.drop,es,Dialogue,JUN   Paquete en la cesta. Ya están a salvo del viento.,res://signal/voice/es/7.drop.ogg,Missing
+8.motor,en,Dialogue,JUN   It ran the first ferry. It'll run the last one too.,res://signal/voice/en/8.motor.ogg,Missing
+8.motor,es,Dialogue,JUN   Movió el primer transbordador. También moverá el último.,res://signal/voice/es/8.motor.ogg,Missing
+8.ferry,en,Dialogue,JUN   Look down. The old tide marks are showing again.,res://signal/voice/en/8.ferry.ogg,Missing
+8.ferry,es,Dialogue,JUN   Mira abajo. Vuelven a verse las marcas de la marea.,res://signal/voice/es/8.ferry.ogg,Missing
+8.escort,en,Dialogue,JUN   Save me a seat. I can fit that winter liner at Haven.,res://signal/voice/en/8.escort.ogg,Missing
+8.escort,es,Dialogue,JUN   Guárdame un sitio. Puedo instalar el forro térmico en Haven.,res://signal/voice/es/8.escort.ogg,Missing
+9.lock,en,Dialogue,OLAN   Separate clocks are holding. You're clear to climb.,res://signal/voice/en/9.lock.ogg,Missing
+9.lock,es,Dialogue,OLAN   Los relojes independientes aguantan. Puedes subir.,res://signal/voice/es/9.lock.ogg,Missing
+9.summit,en,Dialogue,IRI   I signed that test. I assumed every district could share one clock.,res://signal/voice/en/9.summit.ogg,Missing
+9.summit,es,Dialogue,IRI   Firmé esa prueba. Creí que todos los distritos podían compartir un reloj.,res://signal/voice/es/9.summit.ogg,Missing
+10.part,en,Dialogue,NIMA   Try the other side of the transmitter. My name is on it.,res://signal/voice/en/10.part.ogg,Missing
+10.part,es,Dialogue,NIMA   Prueba al otro lado del transmisor. Lleva mi nombre.,res://signal/voice/es/10.part.ogg,Missing
+10.radio,en,Dialogue,"NIMA   I heard your confession, Iri. Now listen to their answer.",res://signal/voice/en/10.radio.ogg,Missing
+10.radio,es,Dialogue,"NIMA   Oí tu confesión, Iri. Ahora escucha su respuesta.",res://signal/voice/es/10.radio.ogg,Missing
+10.escort,en,Dialogue,NIMA   They're calling the roll. Nobody left behind.,res://signal/voice/en/10.escort.ogg,Missing
+10.escort,es,Dialogue,NIMA   Están pasando lista. Nadie se queda atrás.,res://signal/voice/es/10.escort.ogg,Missing
+11.iron,en,Dialogue,IRI   Iron is keeping its own time.,res://signal/voice/en/11.iron.ogg,Missing
+11.iron,es,Dialogue,IRI   Hierro ya marca su propia hora.,res://signal/voice/es/11.iron.ogg,Missing
+11.echo,en,Dialogue,SELA   Echo has its interval back. One clock left.,res://signal/voice/en/11.echo.ogg,Missing
+11.echo,es,Dialogue,SELA   Eco recuperó su intervalo. Solo queda un reloj.,res://signal/voice/es/11.echo.ogg,Missing
+11.quay,en,Dialogue,JUN   The clinic is steady. You can move the final pump now.,res://signal/voice/en/11.quay.ogg,Missing
+11.quay,es,Dialogue,JUN   La clínica está estable. Ya puedes mover la última bomba.,res://signal/voice/es/11.quay.ogg,Missing
+12.selector,en,Radio,ATLAS   The last pump has accepted your assignment.,res://signal/voice/en/12.selector.ogg,Missing
+12.selector,es,Radio,ATLAS   La última bomba ha aceptado tu asignación.,res://signal/voice/es/12.selector.ogg,Missing
+12.walk,en,Dialogue,"IRI   If you hear this, keep the light burning. We're coming home.",res://signal/voice/en/12.walk.ogg,Missing
+12.walk,es,Dialogue,"IRI   Si me oyes, mantén la luz encendida. Volvemos a casa.",res://signal/voice/es/12.walk.ogg,Missing
+arrival.1,en,Dialogue,"Sela   /   See those rails in the dust? We used to walk them home in pairs. One to watch the sky, one to count the ties.",res://signal/voice/en/arrival.1.ogg,Missing
+arrival.1,es,Dialogue,SELA   ¿Ves los rieles entre el polvo? Volvíamos a casa en parejas. Uno miraba el cielo y el otro contaba las traviesas.,res://signal/voice/es/arrival.1.ogg,Missing
+arrival.2,en,Dialogue,"Olan   /   The last tram bell is still on the wire. Every time the wind turns, somebody looks up.",res://signal/voice/en/arrival.2.ogg,Missing
+arrival.2,es,Dialogue,"OLAN   La última campana del tranvía sigue en el cable. Cada vez que cambia el viento, alguien levanta la vista.",res://signal/voice/es/arrival.2.ogg,Missing
+arrival.3,en,Dialogue,Olan   /   We left a lamp burning below the lift. It was the only way the night shift could tell we were still up here.,res://signal/voice/en/arrival.3.ogg,Missing
+arrival.3,es,Dialogue,OLAN   Dejamos una lámpara encendida bajo el ascensor. Así sabía el turno de noche que seguíamos aquí arriba.,res://signal/voice/es/arrival.3.ogg,Missing
+arrival.4,en,Dialogue,Jun   /   The clinic used to be two streets from the water. Now the boat ties up at the front door.,res://signal/voice/en/arrival.4.ogg,Missing
+arrival.4,es,Dialogue,JUN   Antes había dos calles entre la clínica y el agua. Ahora amarramos el barco a la puerta.,res://signal/voice/es/arrival.4.ogg,Missing
+arrival.5,en,Dialogue,Nima   /   I heard Haven through the snow this morning. For a second I could hear the cups in the kitchen.,res://signal/voice/en/arrival.5.ogg,Missing
+arrival.5,es,Dialogue,NIMA   Esta mañana oí Haven a través de la nieve. Por un instante oí las tazas en la cocina.,res://signal/voice/es/arrival.5.ogg,Missing

@@ -1,0 +1,164 @@
+EXILE   /   ZERO FRONTIER
+Tideway   •   0.11   •   Windows x64   •   Offline preview
+
+Extract the full Windows archive to a folder. Start EXILE.exe.
+The executable contains the game data. Keep Godot.txt with it.
+
+FIRST TRIP
+Choose Campaign from the title screen. Pick a local profile and difficulty.
+The 55-second opening can be skipped. Campaign > Replay opening shows
+the descent again without editing a save. Intro playback can be turned
+off in the title settings.
+Story halves exposure. All three difficulties have the same story.
+Beacon practice and Haven Ascent are separate from the campaign.
+Take the emergency module at Relay 07. Use the pickup point again to
+call the shuttle home. At Haven, open Dispatch to choose your next trip.
+
+MOVE AND TRAVEL
+WASD moves and drives. The mouse turns the camera. Shift runs.
+Space jumps, rises in flight or brakes the rover. C crouches. Ctrl descends.
+E interacts, boards and exits. Q launches or recalls the drone. F scans.
+M opens Dispatch. Tab opens Pack. T opens offline ATLAS.
+R recovers at a safe pad. Esc pauses and offers manual saving.
+
+Board the rover for the long roads. Come to a stop on the orange ring.
+Dispatch lets you return to Haven after field objectives and skip the
+drive to previously registered stops on eligible calls. Freight is timed.
+After Letters Afloat and Clear Skies, the ferry and lookout shortcuts are
+available in Dispatch during a free revisit to their districts.
+
+FLOODED DISTRICT
+Drain the upper terrace in High Windows. During The Ferry, restore the
+motor, meet Jun and head west from the clinic. Wait on the green ring by
+the water with Jun nearby. Use the landing and choose Causeway. The boat
+takes both of you toward the rover. Use again to skip the crossing.
+Walk Jun to the rover to board her. You can still take the street.
+Letters Afloat unlocks Kitchen Row as a destination on the ferry.
+Falling into deep water returns you to the most recent dry landing.
+
+ROOF MAIL
+In Haven open Dispatch > Side calls and free travel > Revisit Flooded
+District. Open Dispatch again and choose Roof mail. Launch from the west
+side of the street. Rise above the cables to about 10 m. Hover within
+4 m of the marked kite at less than 2 m/s and pulse. Follow the next
+diamond. The fifth message grants two polymer and recalls the drone.
+Dispatch can stop tracking the route. Scanned messages stay in ATLAS.
+
+HEAT AND AIR
+In Frost Peaks look for scarlet shelters with a gold floor ring. In
+Deepcore look for mint rings by the air valves. Stand inside to warm up
+or restore oxygen. Use to read the log when no mission task is nearby.
+Find next note gives distance and compass bearing. All seven Frost
+entries grant two aerogel together. All three air bays grant two ore.
+
+ECHO UPPER LINE
+At the clinic, restore the service light on the left. Take the striped
+ramp at the west wall to the upper platform. Use the console to recover
+a recording and one wire. Continue down the far ramp and turn right
+for the plant door. The lower arcade remains open. Starting the pump
+at the far end lowers the flood in three stages.
+
+SUPPER
+After rescuing Sela, choose Supper from the return report or Dispatch
+at Haven. On foot, use the dining table to the left of the rover.
+Each newly rescued resident brings a story. Choose a response after the
+fourth line. The answer is saved. Replay preserves your original choice.
+Use Stand up to go back to Haven or Back to return to the supper list.
+
+PASSENGER MESSAGES
+On a rescue, press M and open Rescue log to check progress. Once the
+passenger is aboard, Dispatch offers a passenger request. Mark it to
+visit a roadside transmitter on the return journey. Stop inside the
+ring, exit and use the console under the tower. Choose one reply.
+You can drive straight home or fast travel at any time.
+
+If you skipped a transmission, go to Haven > Dispatch > Residents and
+archives, select a resident and choose Send a message. Your reply
+is saved and grants one supply. Replay never grants an extra item.
+
+The compass on foot shows the camera heading and target direction.
+On a fracture, the grid shows tool progress. Wait for clearance.
+Larger text settings use the text prompts instead of small instruments.
+
+INSIDE NACRE
+At Haven, open Dispatch with M. Choose Inside Nacre, then select a
+district where you have registered the stop. The shortcut takes you
+directly inside. Find the console by the diamond. Use E within two
+metres to open it. The panel scrolls. You can step away and try again.
+
+Iron              Match the lift load by toggling individual weights.
+Echo              Play each bell strip in order. H is high and L is low.
+Deepcore          Open all four vents. Each lever flips nearby vents too.
+Flood             Pour between tanks until A holds the requested amount.
+Frost             Turn the lens by 45 degrees per click, then align it.
+
+Follow the lit ramp to the next number. F gives directions. M replays
+recovered messages and offers a direct ride back. R takes you to the
+current deck. Each solved deck is saved. Leaving or reloading clears
+unfinished puzzle moves. A completed station grants one supply once.
+Restore all five stations for Iri's dedication on the station list.
+
+YOUR CHARACTER
+The story follows Iri Sen. Suit locker changes colours at the title.
+At Haven choose Dispatch > Suit mirror and field kit. Scroll to change
+the callsign, suit, visor, patch, kit, face, hair or Haven helmet.
+Apply saves the look to the active profile. Cancel leaves it unchanged.
+The helmet goes back on during field missions.
+
+ECHO AND DEEPCORE
+The Echo briefing lets you mark the ridge or the spillway. The raised
+left track has better traction. The straight, wet approach gives an
+early roof signal and a faster scan. The route you drive decides the
+benefit. The dial shows speed, surface and bearing.
+
+Launch outside the canopy on foot or from a stationary, level rover.
+Q recalls the drone to the same control mode. The rover stays parked
+while you fly. If you prefer to walk, use the wired link at the clinic.
+Hover over the gold hatch, press F, wait for confirmation, descend
+and use E within three metres while still. The wired link to the left
+can also handle both steps. The amber mark on the battery bar shows
+the return reserve. Once you locate Sela, deliver warmth first for a
+faster escort or restore the service light on the left first to open safe
+passage. You can still light the rail after delivery.
+Clear the blue seams in order. Hold still until each cut finishes.
+Wait for Sela to catch up, board her, then enter the rover yourself.
+At zero power, required cuts can still be completed manually.
+
+WORKSHOP
+Build the survey head after Last Tram. The relay and liner unlock Frost.
+Revisit a registered district through Local signals. Read its archive,
+then approach the marked crate and use E. Stay still until recovery ends.
+New rover parts take two alloy and matching salvage. Owned parts refit
+for free. Pack offers a 30-point patch at a damaged rover if you have
+ordinary wire and alloy. Starred wire is reserved for the survey head.
+Freight earns two alloy per delivery after the story.
+
+RELAY CIRCUITS
+At Haven open Dispatch > Side calls and free travel. Registered districts
+have a four-stop relay route. Start at the first junction and drive between
+the paired posts. Brake at the painted ring and approach the numbered
+terminal. Each stop records progress. The next leg can start with the
+rover aligned. Recover returns you to the last registered ring.
+
+At the second terminal, pulse from nearby on foot or in the drone, or
+connect its cable. A hand-wound coil at the third terminal saves wire.
+The final recording plays when you match the interval between taps.
+Dispatch replays recovered messages and returns you to Haven at any time.
+
+HAVEN
+Talk to residents beside their workstations or through Residents and
+archives. Conversation unlocks a keepsake at each bay and grants a supply
+once. Both endings have a final radio exchange. The profile menu lets you
+revisit the pump decision.
+
+SOUND AND SAVES
+Campaign > Sound, speech and display controls the night mix, channel
+levels, campaign text, mirrored touch layout and optional English system
+narration.
+Speech depends on installed voices. Captions work without them.
+The profile menu can restore a manual save and the checkpoint before
+the final pump choice. Before switching builds, exit and back up
+%APPDATA%\Godot\app_userdata\EXILE - Zero Frontier
+
+This preview has compact districts, generated art and synthesized sound.
+It has not completed commercial release qualification.

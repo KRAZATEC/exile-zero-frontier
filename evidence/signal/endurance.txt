@@ -1,0 +1,11 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Atlas mock   16 provider outcomes
+Road mask   10 seeds
+Weather   24 mid-front restores
+Region transitions 20
+Region transitions 40
+Region transitions 60
+Region transitions 80
+Region transitions 100
+ENDURANCE DONE 0

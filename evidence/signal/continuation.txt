@@ -1,0 +1,280 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS mission 4
+PASS landing 4
+PASS task clock
+PASS walk (2.0, 9.0)
+PASS walk (-1.0, 11.0)
+PASS walk (-2.55, 15.0)
+PASS walk (-2.6, 20.0)
+PASS walk (-5.1, 19.0)
+PASS clock
+PASS task dial
+PASS walk (0.0, 24.0)
+PASS walk (5.2, 31.0)
+PASS dial
+PASS task junction
+PASS walk (0.0, 34.0)
+PASS walk (0.0, 40.0)
+PASS walk (1.6, 42.0)
+PASS walk (1.6, 47.79999)
+PASS junction
+PASS intake 4
+PASS Survey head
+PASS mission 7
+Vehicle (0.000009, 0.789398, -223.9447)
+PASS road complete
+PASS landing 7
+PASS task scan
+PASS walk (2.0, 8.0)
+PASS walk (-2.2, 7.699997)
+PASS scan
+PASS task drop
+PASS drop
+PASS task drain
+PASS walk (-1.0, 8.0)
+PASS walk (2.55, 13.0)
+PASS walk (2.55, 20.0)
+PASS walk (4.0, 26.5)
+PASS drain
+PASS intake 7
+PASS mission 8
+PASS landing 8
+PASS task motor
+PASS walk (2.1, 9.0)
+PASS walk (-5.4, 12.45)
+PASS motor
+PASS task ferry
+PASS walk (-2.5, 12.0)
+PASS walk (-2.5, 20.0)
+PASS walk (4.7, 26.0)
+PASS ferry
+PASS task escort
+PASS walk (2.0, 27.0)
+PASS walk (1.0, 42.0)
+PASS escort
+PASS task board
+PASS walk (2.55, 20.0)
+PASS walk (2.55, 11.0)
+PASS walk (2.25, 3.0)
+PASS walk (2.25, 0.0)
+PASS board
+PASS intake 8
+PASS Winter liner
+PASS mission 5
+Vehicle (-0.00003, 0.789395, -141.7343)
+PASS road complete
+PASS landing 5
+PASS task chalk
+PASS walk (2.1, 9.0)
+PASS walk (-5.4, 12.45)
+PASS chalk
+PASS task locate
+PASS walk (-2.5, 12.0)
+PASS walk (-2.5, 20.0)
+PASS walk (4.7, 26.0)
+PASS locate
+PASS task cut1
+PASS walk (0.0, 36.0)
+PASS cut1
+PASS task cut2
+PASS cut2
+PASS task cut3
+PASS cut3
+PASS task lift
+PASS walk (0.0, 42.0)
+PASS lift
+PASS task escort
+PASS walk (2.1, 44.0)
+PASS walk (1.2, 50.0)
+PASS escort
+PASS task board
+PASS walk (2.2, 44.0)
+PASS walk (0.0, 40.0)
+PASS walk (0.0, 35.0)
+PASS walk (2.55, 20.0)
+PASS walk (2.55, 11.0)
+PASS walk (2.25, 3.0)
+PASS walk (2.25, -2.26442)
+PASS board
+PASS intake 5
+PASS mission 6
+PASS landing 6
+PASS task a
+PASS walk (2.1, 9.0)
+PASS walk (-5.4, 12.45)
+PASS a
+PASS task b
+PASS walk (5.5, 23.0)
+PASS b
+PASS task c
+PASS walk (-5.5, 31.0)
+PASS c
+PASS task align
+PASS walk (0.0, 35.5)
+PASS walk (0.0, 42.0)
+PASS task strip
+PASS walk (2.1, 44.0)
+PASS walk (1.2, 50.0)
+PASS strip
+PASS intake 6
+PASS Clock relay
+PASS mission 9
+Vehicle (-0.000032, 0.789394, -437.6108)
+PASS road complete
+PASS landing 9
+PASS task lock
+PASS walk (2.1, 9.0)
+PASS walk (-5.4, 12.45001)
+PASS lock
+PASS task climb
+PASS walk (0.0, 23.60001)
+PASS summit platform
+PASS task summit
+PASS walk (0.0, 31.5)
+PASS summit
+PASS intake 9
+PASS mission 10
+PASS landing 10
+PASS task part
+PASS walk (5.3, 13.0)
+PASS part
+PASS task radio
+PASS walk (-4.8, 20.0)
+PASS walk (-4.8, 30.0)
+PASS radio
+PASS task escort
+PASS walk (-4.8, 37.0)
+PASS walk (2.0, 42.0)
+PASS escort
+PASS task board
+PASS walk (4.8, 38.0)
+PASS walk (5.0, 34.0)
+PASS walk (4.25, 29.0)
+PASS walk (4.7, 22.0)
+PASS walk (2.55, 20.0)
+PASS walk (2.55, 11.0)
+PASS walk (2.25, 3.0)
+PASS walk (2.25, 0.0)
+PASS board
+PASS intake 10
+PASS mission 11
+PASS landing 11
+PASS task iron
+PASS walk (0.0, 15.0)
+PASS iron
+PASS landing 11
+PASS task echo
+PASS walk (2.5, 12.0)
+PASS walk (2.5, 21.0)
+PASS walk (5.2, 31.0)
+PASS echo
+PASS landing 11
+PASS task quay
+PASS walk (2.5, 12.0)
+PASS walk (2.5, 21.0)
+PASS walk (1.0, 42.0)
+PASS quay
+PASS intake 11
+PASS mission 12
+PASS task selector
+PASS walk (0.0, 11.0)
+PASS physical settlement switch
+PASS task walk
+PASS walk (2.0, 16.0)
+PASS walk (0.3, 25.0)
+PASS walk
+PASS intake 12
+PASS mission 13
+PASS task one
+PASS walk (2.1, 5.0)
+PASS walk (-7.0, 5.6)
+PASS walk (-12.0, 5.8)
+PASS walk (-12.0, 2.6)
+PASS one
+PASS task two
+PASS walk (-12.0, 6.0)
+PASS walk (-5.0, 6.0)
+PASS walk (10.0, 6.0)
+PASS two
+PASS task three
+PASS walk (3.0, 10.0)
+PASS walk (-5.5, 14.0)
+PASS three
+PASS task table
+PASS walk (8.0, 1.3)
+PASS table
+PASS intake 13
+PASS mission 14
+PASS landing 14
+PASS task plate
+PASS walk (2.1, 9.0)
+PASS walk (-5.4, 12.45001)
+PASS plate
+PASS task install
+PASS walk (-2.5, 12.0)
+PASS walk (-2.5, 20.0)
+PASS walk (4.7, 26.0)
+PASS install
+PASS intake 14
+PASS mission 15
+PASS landing 15
+PASS task card
+PASS walk (2.0, 9.0)
+PASS walk (-1.0, 11.0)
+PASS walk (-2.55, 15.0)
+PASS walk (-2.6, 20.0)
+PASS walk (-5.1, 19.0)
+PASS card
+PASS task ticket
+PASS walk (0.0, 34.0)
+PASS walk (0.0, 40.0)
+PASS walk (1.6, 42.0)
+PASS walk (1.6, 47.79999)
+PASS ticket
+PASS intake 15
+PASS mission 16
+PASS landing 16
+PASS task seam
+PASS walk (2.0, 10.0)
+PASS walk (-5.0, 22.0)
+PASS walk (-7.0, 26.0)
+PASS seam
+PASS task roll
+PASS walk (0.0, 35.5)
+PASS walk (0.0, 42.0)
+PASS roll
+PASS intake 16
+PASS mission 17
+PASS landing 17
+PASS task bag1
+PASS walk (2.1, 9.0)
+PASS walk (-5.4, 12.45)
+PASS bag1
+PASS task bag2
+PASS walk (-2.5, 12.0)
+PASS walk (-2.5, 20.0)
+PASS walk (4.7, 26.0)
+PASS bag2
+PASS intake 17
+PASS mission 18
+PASS landing 18
+PASS task camp1
+PASS walk (2.1, 9.0)
+PASS walk (-5.4, 12.45001)
+PASS camp1
+PASS task camp2
+PASS walk (-4.75, 20.0)
+PASS walk (-4.75, 37.0)
+PASS walk (5.5, 41.0)
+PASS camp2
+PASS intake 18
+PASS mission 19
+Vehicle (-0.000001, 0.767733, -307.5943)
+PASS road complete
+PASS landing 19
+PASS task freight
+PASS walk (0.0, 15.0)
+PASS freight
+PASS intake 19
+CONTINUATION DONE 0

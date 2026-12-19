@@ -1,0 +1,27 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS field kit retained
+PASS empty drone recalled with wrap
+PASS drop and drone charge restored
+PASS pause cancels unfinished cut
+PASS late collider rollback
+PASS verified cut 0
+PASS verified cut 1
+PASS verified cut 2
+PASS restored passage 0
+PASS restored passage 1
+PASS restored passage 2
+PASS restored passage 3
+PASS restored passage 4
+PASS restored passage 5
+PASS restored passage 6
+PASS restored passage 7
+PASS restored passage 8
+PASS restored passage 9
+PASS escort restored
+PASS boarded passenger restored once
+PASS one reward after duplicate intake
+PASS Ridge applied
+PASS pre-choice restored
+PASS Quay and freight retained
+RECOVERY DONE 0

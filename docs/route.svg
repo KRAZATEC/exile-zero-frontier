@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 475" width="1020" height="712">
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M0 40V0H40" fill="none" stroke="#274452"/></pattern></defs>
+<rect width="680" height="475" fill="#102735"/><g fill="#fff6e8" font-family="Segoe UI, sans-serif">
+<text x="32" y="38" font-size="22" font-weight="600">EXILE   /   THE LOST BEACON</text>
+<g transform="translate(40,65)">
+<rect width="480" height="360" fill="url(#grid)" stroke="#486077"/>
+<path d="M30 320L170 288L255 148L372 176L435 78" fill="none" stroke="#ff9b48" stroke-width="4" stroke-linejoin="round"/>
+<g fill="#53d7ce"><circle cx="30" cy="320" r="6"/><circle cx="170" cy="288" r="5"/><circle cx="255" cy="148" r="5"/><circle cx="372" cy="176" r="5"/><circle cx="435" cy="78" r="5"/></g>
+<g font-size="13"><text x="18" y="342">Home  30, 40</text><text x="167" y="310">Shelf  170, 72</text><text x="185" y="131">Ribs  255, 212</text><text x="340" y="198">Bend  372, 184</text><text x="346" y="61">Outpost  435, 282</text>
+<text x="22" y="32">N</text><path d="M27 79V43l-5 9m5-9 5 9M345 326v6h100v-6" fill="none" stroke="#53d7ce" stroke-width="2"/>
+<text x="374" y="349">100 m</text></g></g>
+<g transform="translate(545 93)" font-size="13"><text fill="#53d7ce">METRES</text><text y="22">East, north</text><text y="44">40 m grid</text><text y="95" fill="#53d7ce">CAPSULE</text><text y="117">1.82 m tall</text><text y="139">0.34 m radius</text><text y="190" fill="#53d7ce">PATH</text><text y="212">3 m clear min</text><text y="234">12 m disc</text><text y="256">3.2 m/s</text></g>
+<text x="40" y="453" font-size="13">Follow the amber trail out. Follow the illuminated forks back to Haven.</text></g></svg>

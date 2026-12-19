@@ -1,0 +1,19 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS  3 s run 13.20003 m expected 13.2
+PASS  turn waits for deceleration
+PASS  pivot 540.00 degrees / s
+PASS  jump height 0.856 m and grounded
+PASS  heavy landing
+PASS  fall recovery
+PASS  grade 20 degrees gain 0.867 m
+PASS  grade 40 degrees gain 1.378 m
+PASS  grade 46 degrees gain -5.180 m
+PASS  thin tread and tall riser 0.205 m at -2.650
+PASS  blocked standing
+PASS  stand after clearance
+PASS  moving deck boot drift 0.0001 m (actor 71.068)
+PASS  camera obstruction retracts
+PASS  no instant camera pop
+PASS  camera extension returns
+MOTOR DONE failures 0

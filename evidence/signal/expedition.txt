@@ -1,0 +1,71 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS walk (69.0, 49.0)
+PASS walk (93.0, 91.0)
+PASS walk (135.0, 64.0)
+PASS walk (167.0, 52.0)
+PASS acquired module on foot
+PASS shuttle restored power
+PASS cargo secured
+Vehicle (-0.00002, 0.776909, -307.5841)
+PASS road complete
+PASS safe exit
+PASS walk (0.0, 15.0)
+PASS capacitor
+PASS walk (6.0, 16.0)
+PASS walk (7.0, 26.0)
+PASS east tower
+PASS walk (5.0, 12.0)
+PASS walk (2.2, 10.0)
+PASS walk (2.25, 2.5)
+PASS walk (2.25, -2.40976)
+PASS rover seat
+PASS driver seated
+Vehicle (0.0, 0.92, 0.0)
+PASS road complete
+PASS physical intake 2
+PASS cargo secured
+Vehicle (-0.000016, 0.788817, -847.8084)
+PASS road complete
+PASS safe exit
+PASS walk (-2.1, 5.0)
+PASS walk (-3.0, 8.0)
+PASS wire scan
+PASS wire drop
+PASS walk (-6.0, 8.0)
+PASS walk (-7.55, 11.0)
+PASS walk (-7.55, 18.5)
+PASS walk (-5.0, 19.0)
+PASS light
+PASS walk (-1.8, 29.0)
+PASS walk (0.0, 31.0)
+PASS door
+PASS walk (0.0, 36.0)
+PASS seam 0
+PASS seam 1
+PASS seam 2
+PASS walk (0.0, 41.0)
+PASS sample
+PASS walk (4.5, 42.0)
+PASS walk (5.0, 45.0)
+PASS pump
+PASS walk (2.0, 46.0)
+PASS walk (2.5, 50.0)
+PASS escort
+PASS walk (2.5, 43.0)
+PASS walk (0.0, 40.0)
+PASS walk (0.0, 35.0)
+PASS walk (2.5, 29.0)
+PASS walk (2.65, 18.0)
+PASS walk (2.65, 10.0)
+PASS walk (2.25, 2.5)
+PASS walk (2.25, -2.189331)
+Passenger (2.5, 0.0, 0.76312)   stuck 0.0
+PASS board
+PASS passenger seat
+PASS rover seat
+PASS driver seated
+Vehicle (0.0, 0.92, 0.0)
+PASS road complete
+PASS physical intake 3
+EXPEDITION DONE 0

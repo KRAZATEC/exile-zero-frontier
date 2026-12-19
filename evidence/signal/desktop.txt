@@ -1,0 +1,14 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+OpenGL API 3.3.0 - Build 32.0.101.7088 - Compatibility - Using Device: Intel - Intel(R) UHD Graphics
+
+Scene | Frames | Median ms | P95 ms | Max ms | Peak draws | Engine static MiB | GPU reported MiB
+Title | 96 | 14.18 | 40.60 | 49.20 | 271 | 133.6 | 79.8
+Haven | 96 | 17.88 | 29.80 | 39.03 | 311 | 144.4 | 90.0
+Iron Wasteland | 96 | 16.60 | 18.69 | 22.47 | 324 | 161.6 | 95.6
+Echo City | 96 | 19.03 | 26.47 | 33.77 | 361 | 178.8 | 98.3
+Echo wet night | 96 | 19.73 | 32.42 | 42.48 | 362 | 178.9 | 98.4
+Deepcore Mines | 96 | 19.77 | 35.59 | 38.95 | 339 | 179.2 | 95.2
+Flooded District | 96 | 18.94 | 31.45 | 36.51 | 734 | 185.9 | 98.0
+Frost Peaks | 96 | 16.89 | 18.79 | 29.33 | 320 | 188.2 | 107.4
+Deepcore air shaft | 96 | 15.90 | 24.52 | 57.35 | 134 | 200.4 | 111.3
+BENCHMARK DONE

@@ -1,0 +1,12 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS 0.21 Quay settlement and freight
+PASS resident and unique reward
+PASS 0.21 suit migration
+PASS load into rebuilt Haven
+PASS 0.22 checkpoint written separately
+PASS pre-choice checkpoint restored
+PASS alternate decision committed
+PASS previous save unchanged
+UPGRADE DONE 0
+Matched 5 prior files

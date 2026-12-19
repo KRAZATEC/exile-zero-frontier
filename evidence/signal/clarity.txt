@@ -1,0 +1,23 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS axis inversion, dead zone and reduced motion
+PASS look input reversed on both axes
+PASS movement conflict rejected
+PASS dispatch rebound
+PASS controller focus restored after mapping
+PASS persistent controls
+PASS new shortcut opens Dispatch
+PASS sprint latch
+PASS second press clears sprint
+PASS hold crouch
+PASS release crouch
+PASS custom Use takes priority over pulse
+PASS caption and history
+PASS touch crouch starts on press
+PASS touch crouch ends on release
+PASS mirrored touch layout
+PASS long caption split
+PASS caption continues
+PASS full caption retained
+PASS bounded history
+CLARITY DONE 0

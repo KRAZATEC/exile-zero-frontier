@@ -1,0 +1,28 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS settled height 0.7894 and four contacts
+PASS overload rejected
+PASS load 0 surface 0 stops 10.51 to 10.51 m
+PASS load 0 surface 1 stops 10.76 to 10.76 m
+PASS load 0 surface 2 stops 11.27 to 11.28 m
+PASS load 0 surface 3 stops 11.95 to 11.95 m
+PASS load 0 surface 4 stops 13.32 to 13.32 m
+PASS load 0 surface 5 stops 26.57 to 26.57 m
+PASS load 225 surface 0 stops 11.94 to 11.94 m
+PASS load 225 surface 1 stops 11.83 to 11.85 m
+PASS load 225 surface 2 stops 11.82 to 11.83 m
+PASS load 225 surface 3 stops 12.31 to 12.31 m
+PASS load 225 surface 4 stops 13.32 to 13.32 m
+PASS load 225 surface 5 stops 25.79 to 25.79 m
+PASS roll recovery 0
+PASS roll recovery 1
+PASS roll recovery 2
+PASS roll recovery 3
+PASS roll recovery 4
+PASS roll recovery 5
+PASS roll recovery 6
+PASS roll recovery 7
+PASS roll recovery 8
+PASS roll recovery 9
+PASS park creep 0.001
+ROVER DONE 0

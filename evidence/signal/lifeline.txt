@@ -1,0 +1,40 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS specific intent without substring hits
+PASS admit request
+PASS admit request
+PASS admit request
+PASS admit request
+PASS admit request
+PASS admit request
+PASS sliding request window
+PASS seat 3
+PASS pin
+PASS restore
+PASS no remote send
+PASS terminal
+PASS one persisted reward
+PASS replay only
+PASS seat 5
+PASS pin
+PASS restore
+PASS no remote send
+PASS terminal
+PASS one persisted reward
+PASS replay only
+PASS seat 8
+PASS pin
+PASS restore
+PASS no remote send
+PASS terminal
+PASS answer later at Haven
+PASS one persisted reward
+PASS replay only
+PASS seat 10
+PASS pin
+PASS restore
+PASS no remote send
+PASS terminal
+PASS one persisted reward
+PASS replay only
+LIFELINE DONE 0

@@ -1,0 +1,21 @@
+Verified EXILE.exe
+Verified EXILE-debug.exe
+Verified EXILE-debug.apk
+Verified EXILE-0.22-Windows.zip
+Verified EXILE-0.22-Godot.zip
+Verified Godot.txt
+Verified How to play.txt
+.\tmp\signal\verify-bd357de661984291a88132822a664800
+PASS one purchase Scanner
+PASS one purchase Fast dock
+PASS one purchase Cutter cradle
+PASS one purchase Repair kit
+PASS patch protected stock and duplicate request
+PASS story recipe after optional spending
+PASS scope follows focus
+PRODUCTION DONE 0
+PASS independent 3D quality 0
+PASS two speakers
+PASS release on title
+SIGNAL DONE 0
+Verified exported input digests

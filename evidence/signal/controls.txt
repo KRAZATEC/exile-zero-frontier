@@ -1,0 +1,12 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS  skip transfers control
+PASS  left touch moves
+PASS  concurrent right touch looks
+PASS  pointer lifetimes independent
+PASS  touch release stops movement
+PASS  mirrored right thumb moves
+PASS  mirrored left thumb looks
+PASS  modal blocks new movement
+PASS  fixture is focused
+PASS  context button issues validated pickup

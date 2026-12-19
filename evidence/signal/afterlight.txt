@@ -1,0 +1,27 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS replay exit at 0.0
+PASS replay exit at 11.1
+PASS replay exit at 19.0
+PASS replay exit at 28.0
+PASS replay exit at 38.0
+PASS replay exit at 52.0
+PASS replay exit at 55.1
+PASS full descent
+PASS handoff
+PASS ridge grip and fact
+PASS wired scan
+PASS light first
+PASS light then warmth
+PASS order persisted
+PASS skipped descent
+PASS spillway and early beacon
+PASS warmth first
+PASS campaign touch layout mirrored
+PASS conversation once 3
+PASS conversation once 5
+PASS conversation once 8
+PASS conversation once 10
+PASS final channel Ridge
+PASS final channel Quay
+AFTERLIGHT DONE 0

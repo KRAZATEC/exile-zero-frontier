@@ -1,0 +1,29 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+KEYBOARD
+PASS  area focus clear
+PASS  uncommitted reach
+PASS  jump interrupts before contact, hand released
+PASS  pause aborts
+PASS  lost focus
+PASS  prop disappears
+PASS  verified grip 0.00025 m
+PASS  duplicate use ignored
+PAD EVENTS
+PASS  area focus clear
+PASS  uncommitted reach
+PASS  jump interrupts before contact, hand released
+PASS  verified grip 0.00003 m
+PASS  duplicate use ignored
+TOUCH ACTIONS
+PASS  area focus clear
+PASS  uncommitted reach
+PASS  jump interrupts before contact, hand released
+PASS  verified grip 0.00003 m
+PASS  duplicate use ignored
+PASS  blocked vault sweep
+PASS  vault while touching rail
+PASS  point blank vault landed
+PASS  ladder interrupted
+PASS  descend from upper deck
+INTERRUPTION DONE failures 0

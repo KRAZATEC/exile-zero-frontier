@@ -1,0 +1,42 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Checked internal conversion, replay and future format
+M2  Towpath  revision 2902
+M3  Eleven Seconds  revision 2913
+M4  Last Tram  revision 2917
+M5  Shift Change  revision 2925
+M6  Paper Mountain  revision 2931
+M7  High Windows  revision 2934
+M8  The Ferry  revision 2939
+M9  Windward  revision 2942
+M10  A Long Pause  revision 2946
+M11  Unison  revision 2949
+M12  Home Signal  revision 2951
+M13  Place Settings  revision 2955
+M14  A Better Road  revision 2957
+M15  Ghost Fare  revision 2959
+M16  Aftershift  revision 2961
+M17  Letters Afloat  revision 2963
+M18  Clear Skies  revision 2965
+M19  Night Freight  revision 2966
+M19  Night Freight  revision 2967
+M2  Towpath  revision 2969
+M3  Eleven Seconds  revision 2980
+M4  Last Tram  revision 2984
+M7  High Windows  revision 2987
+M8  The Ferry  revision 2992
+M5  Shift Change  revision 3000
+M6  Paper Mountain  revision 3006
+M9  Windward  revision 3009
+M10  A Long Pause  revision 3013
+M11  Unison  revision 3016
+M12  Home Signal  revision 3018
+M13  Place Settings  revision 3022
+M14  A Better Road  revision 3024
+M15  Ghost Fare  revision 3026
+M16  Aftershift  revision 3028
+M17  Letters Afloat  revision 3030
+M18  Clear Skies  revision 3032
+M19  Night Freight  revision 3033
+M19  Night Freight  revision 3034
+STORY DONE 0

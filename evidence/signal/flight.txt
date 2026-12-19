@@ -1,0 +1,12 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS started from Dispatch (0.0, 0.0, 226.0) speed 0.0
+PASS launch (-5.0, 1.8, -9.119995) speed 0.0
+PASS read 1 (-5.0, 10.59999, -10.59) speed 0.0
+PASS read 2 (-5.0, 10.59999, -18.53995) speed 0.0
+PASS read 3 (-5.0, 10.59999, -26.4899) speed 0.0
+PASS read 4 (-5.0, 10.59999, -34.43985) speed 0.0
+PASS read 5 (-5.0, 10.59999, -42.53976) speed 0.0
+PASS automatic return (-5.0, 2.248413, -9.495636) speed 1.21026742458344
+PASS delivery saved (-5.0, 2.248413, -9.495636) speed 1.21026742458344
+ROOF DONE 0

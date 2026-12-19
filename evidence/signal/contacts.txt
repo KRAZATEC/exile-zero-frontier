@@ -1,0 +1,9 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS  vault rise 0.76 m   palm 264 samples, peak 0.00009811746713 m   rung feet 0 samples, peak 0.0 m
+PASS  vault rise 1.06 m   palm 264 samples, peak 0.00020033711917 m   rung feet 0 samples, peak 0.0 m
+PASS  ladder rise 3.3 m   palm 204 samples, peak 0.00024538478465 m   rung feet 203 samples, peak 0.00037581307697 m
+PASS  vault rise 0.94 m   palm 264 samples, peak 0.00038758962182 m   rung feet 0 samples, peak 0.0 m
+PASS  ladder rise 4.8 m   palm 200 samples, peak 0.00033058974077 m   rung feet 199 samples, peak 0.0005083376891 m
+PASS  ladder rise 4.8 m   palm 200 samples, peak 0.00026405000244 m   rung feet 199 samples, peak 0.00057577830739 m
+CONTACTS DONE failures 0

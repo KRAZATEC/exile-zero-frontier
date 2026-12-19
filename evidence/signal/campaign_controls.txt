@@ -1,0 +1,19 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS title opens on Campaign
+PASS mouse opens profiles
+PASS New campaign screen
+PASS opening sequence starts
+PASS skip opening
+PASS beacon reward to dispatch
+PASS first route briefing and accept
+PASS map blocks gameplay
+PASS Esc returns to field
+PASS T opens ATLAS
+PASS Esc pauses
+PASS Resume
+PASS virtual Use loads rover
+PASS virtual Pause
+PASS virtual Pack
+PASS Continue restores driving
+CAMPAIGN_CONTROLS DONE 0
