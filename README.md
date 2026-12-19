@@ -4,7 +4,7 @@
 
 **Signal   ·   v0.22   ·   Offline campaign   ·   Godot 4.7.2**
 
-[**Play on Windows**](https://github.com/KRAZATEC/exile-zero-frontier/releases/download/v0.22.0/EXILE-0.22-Windows.zip)　|　[**Android debug**](https://github.com/KRAZATEC/exile-zero-frontier/releases/download/v0.22.0/EXILE-debug.apk)　|　[**41-second preview**](https://github.com/KRAZATEC/exile-zero-frontier/releases/download/v0.22.0/resonance-preview.mp4)　|　[**Release notes**](https://github.com/KRAZATEC/exile-zero-frontier/releases/tag/v0.22.0)
+[**Play on Windows**](https://github.com/KRAZATEC/exile-zero-frontier/releases/download/v0.22.0/EXILE-0.22-Windows.zip)　|　[**Android debug**](https://github.com/KRAZATEC/exile-zero-frontier/releases/download/v0.22.0/EXILE-debug.apk)　|　[**Game assets**](https://github.com/KRAZATEC/exile-zero-frontier/releases/download/v0.22.0/EXILE-0.22-Game-Assets.zip)　|　[**41-second preview**](https://github.com/KRAZATEC/exile-zero-frontier/releases/download/v0.22.0/resonance-preview.mp4)　|　[**Release notes**](https://github.com/KRAZATEC/exile-zero-frontier/releases/tag/v0.22.0)
 
 [![A rover and its pilot arrive at the Echo City lift](evidence/link/arrival.png)](#first-shift)
 
